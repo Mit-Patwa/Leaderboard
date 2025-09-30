@@ -1,0 +1,30 @@
+server:
+  host: "localhost"
+  port: 8080
+
+
+jwt:
+  secret: "super-secret-key"
+  expiration_seconds: 3600
+
+log:
+  level: "info"
+  format: "json"
+
+postgres:
+  host: "localhost"
+  port: 5432
+  user: mit.patwa
+  password: "" 
+  dbname: mit_patwa
+  sslmode: disable
+
+redis:
+  host: "localhost"
+  port: 6379
+
+kafka:
+  brokers:
+    - "localhost:9092"
+  topic: "leaderboard-scores"
+  group_id: "score-consumers"
